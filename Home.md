@@ -23,24 +23,24 @@ The roadmap is subject to change as priorities change and others start to use th
 
 **v0.3.2**
 * Table with metrics about Delivery Rate, Work In Process, and Lead Time
-** Include same metrics outliers removed
+    * Include same metrics outliers removed
 
 * System Balance chart and table
 * Work item break downs that are defined by data
-** Example: 
-*** Breakdown of Class of Services (CoS) and by Work Types in each CoS
+    * Example: 
+        * Breakdown of Class of Services (CoS) and by Work Types in each CoS
 
 **v0.3.1**
 * Failure Demand run chart
 
 **v0.3.0**
 * Customize charts
-** Lead Time Run Chart / Control Chart
-*** Click to remove outliers and recalculate dataset
-*** Vertical lines when mouse over shows Annotation (if defined in data)
-** CFD
-*** Support multiple columns from data (such as Analysis, Development, Test, etc)
-*** Ability to select with checkmark to turn on and off columns in chart
+    * Lead Time Run Chart / Control Chart
+        * Click to remove outliers and recalculate dataset
+        * Vertical lines when mouse over shows Annotation (if defined in data)
+    * CFD
+        * Support multiple columns from data (such as Analysis, Development, Test, etc)
+        * Ability to select with checkmark to turn on and off columns in chart
 
 **v0.x.x**
 (The work here is subject to change but as of now this is where I envision it possibly going)
@@ -50,13 +50,13 @@ The roadmap is subject to change as priorities change and others start to use th
 
 **v0.2.5**
 * Application configuration management
-** Ability to create custom mapping between data and charts
+    * Ability to create custom mapping between data and charts
 
 **v0.2.4**
 * Caching data client side
 * Refresh button to update cache before TTL expires
 * Application configuration management
-** Ability to change the caching TTL
+    * Ability to change the caching TTL
 
 **v0.2.3**
 * Integrate OAuth 2.0 with Google sign in
@@ -64,10 +64,10 @@ The roadmap is subject to change as priorities change and others start to use th
 
 **v0.2.2**
 * Application configuration management
-** Setting to choose file on local file system OR in a database (NoSQL)
-*** Requires Nodejs REST service to serve configuration
-*** Requires NoSQL such as MongoDB or CouchBase Community (preferred)
-**** All services and databases should be Docker containers
+    * Setting to choose file on local file system OR in a database (NoSQL)
+    * Requires Nodejs REST service to serve configuration
+    * Requires NoSQL such as MongoDB or CouchBase Community (preferred)
+    * All services and databases should be Docker containers
 
 **v0.2.1**
 * Replace Highcharts with D3
