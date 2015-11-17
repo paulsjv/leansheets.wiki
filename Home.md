@@ -10,6 +10,8 @@ The roadmap is subject to change as priorities change and others start to use th
 * Download data in database as CSV
 * Download charts as PNG and/or PDF
 * Dependency charts with Lead Time data
+* Blocker and Defect clustering
+* Account for Wait Queues
 
 **v0.3.5**
 * Work Risk profiles
