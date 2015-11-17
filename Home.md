@@ -76,6 +76,7 @@ The roadmap is subject to change as priorities change and others start to use th
 
 **v0.2.0**
 * Forecasting module based on dataset that is selected via the date range picker and filters that are set.
+* Ability to use calendar days, business days, and remove holidays
 
 **v0.1.2**
 * Gulp integration with [web-build framework](https://github.com/tniswong/web-build)
