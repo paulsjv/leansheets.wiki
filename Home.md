@@ -1,9 +1,15 @@
 # Welcome to the LeanSheets wiki!
 
 ## Roadmap
-The roadmap is subject to change as priorities change and others start to use the tool.  Current thought is that possibly between releases v0.2.x and v0.3.x there might be work done to support exporting data from JIRA and Rally.  Also, at some point there will be work to migrate from Google Sheets to a database and back out to Google Sheets.  Downloading CSV versions of data that is stored in the database.  The ability to export charts will be added as well.
+The roadmap is subject to change as priorities change and others start to use the tool.  Current thought is that possibly between releases v0.2.x and v0.3.x there might be work done to support exporting data from JIRA, Rally, and supporting Monte Carlo simulations.  Also, at some point there will be work to migrate from Google Sheets to a database and back out to Google Sheets.  Downloading CSV versions of data that is stored in the database.  The ability to export charts will be added as well.
 
 ## Versions
+**v0.x.x**
+* Migrate data from Google Sheets to server side database
+* Migrate data from server side database to Google Sheets
+* Download data in database as CSV
+* Download charts as PNG and/or PDF
+
 **v0.3.5**
 * Work Risk profiles
 
@@ -34,6 +40,12 @@ The roadmap is subject to change as priorities change and others start to use th
 ** CFD
 *** Support multiple columns from data (such as Analysis, Development, Test, etc)
 *** Ability to select with checkmark to turn on and off columns in chart
+
+**v0.x.x**
+(The work here is subject to change but as of now this is where I envision it possibly going)
+* Exporting data from JIRA
+* Exporting data from Rally
+* Monte Carlo simulation
 
 **v0.2.5**
 * Application configuration management
