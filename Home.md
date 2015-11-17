@@ -9,6 +9,7 @@ The roadmap is subject to change as priorities change and others start to use th
 * Migrate data from server side database to Google Sheets
 * Download data in database as CSV
 * Download charts as PNG and/or PDF
+* Dependency charts with Lead Time data
 
 **v0.3.5**
 * Work Risk profiles
