@@ -19,6 +19,4 @@ When only looking at one of the systems in the system of systems the terminology
 
 **Cycle Time** is how long each work item stays in one of the columns/states.
 
-Usually, each state on the Kanban board has Work In Progress limits (WIP Limits).  These WIP limits are policies that inform the viewer how many work items can be in a single column.  When all WIP limits from each state are added this is known as the System Capacity.
-
 **State** - a column on a Kanban board where a work item is currently at.  Each state is identified at the top of the board. (e.g. Ideas, Biz Case Dev, etc.)
