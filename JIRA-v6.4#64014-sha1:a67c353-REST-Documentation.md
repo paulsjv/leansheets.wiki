@@ -26,7 +26,7 @@ Field | JIRA Field
 ------------ | -------------
 key | `issues[].key`
 title | `issues[].fields.parent.fields.summary`
-issueType | `issues[].fields.issuetype.name`
+workType | `issues[].fields.issuetype.name`
 project | `issues[].fields.labels[]`
 service | `issues[].fields.project.name`
 classOfService | `issues[].fields.labels[]`
