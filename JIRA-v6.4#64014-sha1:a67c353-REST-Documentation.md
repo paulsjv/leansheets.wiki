@@ -28,4 +28,6 @@ key | `issues[].key`
 title | `issues[].fields.parent.fields.summary`
 issueType | `issues[].fields.issuetype.name`
 project | `issues[].fields.labels[]`
+service | ???
+classOfService | ???
 statuses[] | **GIVEN:** `issues[].changelog.histories[].items[]field === "status"` **THEN:** ` [ { created: issues[].changelog.histories[].created, fromStatus: issues[].changelog.histories[].items[].fromString, toStatus: issues[].changelog.histories[].items[].toString }, ... ]`
