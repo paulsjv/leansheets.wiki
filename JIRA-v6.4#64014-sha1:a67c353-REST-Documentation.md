@@ -20,7 +20,7 @@ To get the history of workflow status changes make sure to add the parameter of 
 
 ## Extract, Transform, Load
 
-The fields below are the desired JIRA fields from the work item that should map to the domain.
+The fields below is an example of desired JIRA fields from the work item that should map to the domain. Each system could have a different mapping depending on how users are using JIRA.  See [Extract, Transform, Load (ETL)](https://github.com/paulsjv/leansheets/wiki/Extract,-Transform,-Load-(ETL)) wiki page for more information about all field mappings.
 
 Field | JIRA Field
 ------------ | -------------
