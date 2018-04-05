@@ -8,8 +8,12 @@ For all the JIRA calls Postman was used and Basic Auth was used in the header of
 
 HTTP Method | URL
 ------------ | -------------
-**GET** | https://**< jira.local >**/rest/api/2/search?jql=project%20%3D%20< project key >
+**GET** | `https://<jira.local>/rest/api/2/search?jql=project%20%3D%20<projectKey>`
 
-For each issue to get changelog use the following from the returned JSON.
+Parameter | Description
+------------ | -------------
+`jql=<urlEncode string>` | JIRA's JQL to send to the endpoint
+`maxResults=<number>` | Number of results to return for each call. Defalut 50 max 1000
+`expand=<string>` | options to choose from are: `operations,editmeta,changelog,transitions,renderedFields`
 
-`{ issues[].self }`
+To get the history of workflow status changes make sure to add the parameter of `expand=changelog` to the REST api call.
