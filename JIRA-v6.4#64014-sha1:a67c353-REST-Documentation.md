@@ -17,3 +17,15 @@ Parameter | Description
 `expand=<string>` | options to choose from are: `operations,editmeta,changelog,transitions,renderedFields`
 
 To get the history of workflow status changes make sure to add the parameter of `expand=changelog` to the REST api call.
+
+## Extract, Transform, Load
+
+The fields below are the desired JIRA fields from the work item that should map to the domain.
+
+Field | JIRA Field
+------------ | -------------
+key | `issues[].key`
+title | `issues[].fields.parent.fields.summary`
+issueType | `issues[].fields.issuetype.name`
+project | `issues[].fields.labels[]`
+statuses[] | **GIVEN:** `issues[].changelog.histories[].items[]field === "status"` **THEN:** ` [ { created: issues[].changelog.histories[].created, fromStatus: issues[].changelog.histories[].items[].fromString, toStatus: issues[].changelog.histories[].items[].toString }, ... ]`
