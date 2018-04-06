@@ -33,3 +33,4 @@ project | `issues[].fields.labels[]`
 service | `issues[].fields.project.name`
 classOfService | `issues[].fields.labels[]`
 statuses[] | **GIVEN:** `issues[].changelog.histories[].items[]field === "status"` **THEN:** ` [ { created: issues[].changelog.histories[].created, fromStatus: issues[].changelog.histories[].items[].fromString, toStatus: issues[].changelog.histories[].items[].toString }, ... ]`
+dueDate | `issues[].fields.duedate`
