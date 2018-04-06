@@ -8,7 +8,8 @@ For all the JIRA calls Postman was used and Basic Auth was used in the header of
 
 HTTP Method | URL
 ------------ | -------------
-**GET** | `https://<jira.local>/rest/api/2/search?jql=project%20%3D%20<projectKey>`
+**GET** | `https://<jira.local>/rest/api/2/search?jql=<string>&maxResults=<integer>&startAt=<integer>&fields=<string>,<string>&expand=<string>,<string>`
+**POST** | `https://<jira.local>/rest/api/2/search`
 
 Parameter | Description
 ------------ | -------------
