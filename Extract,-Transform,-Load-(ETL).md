@@ -7,3 +7,4 @@ project | If the work item is part of a larger project or feature in order to tr
 service | The service the work item is or has been through
 classOfService | The class of service the work item flowed
 statuses[] | All the different statuses the work item has been assigned
+dueDate | The date that the work item must be completed
