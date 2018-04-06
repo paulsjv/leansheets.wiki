@@ -15,7 +15,7 @@ Parameter | Description
 `jql=<urlEncode string>` | JIRA's JQL to send to the endpoint
 `maxResults=<number>` | Number of results to return for each call. Defalut 50 max 1000
 `expand=<string>,<string>,...` | options to choose from are: `operations,editmeta,changelog,transitions,renderedFields`
-`fields=<string>,<string>...` | fields to return from the api call
+`fields=<string>,<string>...` | fields to return from the api call (e.g. `fields=summary,labels,project,issuetype`)
 
 To get the history of workflow status changes make sure to add the parameter of `expand=changelog` to the REST api call.
 
