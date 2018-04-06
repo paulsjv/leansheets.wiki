@@ -9,7 +9,7 @@ For all the JIRA calls Postman was used and Basic Auth was used in the header of
 HTTP Method | URL
 ------------ | -------------
 **GET** | `https://<jira.local>/rest/api/2/search?jql=<string>&maxResults=<integer>&startAt=<integer>&fields=<string>,<string>&expand=<string>,<string>`
-**POST** | `https://<jira.local>/rest/api/2/search`
+**POST** | `https://<jira.local>/rest/api/2/search` **BODY** `{ "jql":"<string>","maxResults":<integer>,"startAt:<integer>,"expand":["<string>"],"fields":["<string>"]}`
 
 Parameter | Description
 ------------ | -------------
