@@ -18,6 +18,6 @@ Following are examples of some APIs which work without Authentication
 
 HTTP Method | URL
 ------------ | -------------
-**GET** | `https://jira.carezen.local/rest/api/2/dashboard`
-**GET** | `https://jira.carezen.local/rest/api/latest/issue/CAREUS-1234?expand=names,renderedFields`
-**GET** | `https://jira.carezen.local/rest/menu/latest/appswitcher`
+**GET** | `https://jira.local/rest/api/2/dashboard`
+**GET** | `https://jira.local/rest/api/latest/issue/Jira-1234?expand=names,renderedFields`
+**GET** | `https://jira.local/rest/menu/latest/appswitcher`
