@@ -6,7 +6,7 @@ Jira's Basic Authentication involves sending Base64 encoded string of form `user
 
 We need to create a http-header named `Authorization` of following form
 
-`"Authorzation: Basic [BASE-64-encoded-value-of- username:password]"`
+`"Authorzation: Basic [(BASE 64 encoded value of)username:password]"`
 
 
 # Calling JIRA RESTful API and returning JIRA Project Workflow
