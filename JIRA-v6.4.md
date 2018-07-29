@@ -22,9 +22,7 @@ HTTP Method | URL
 **GET** | `https://[jira-url]/rest/menu/latest/appswitcher`
 
 
-# Project Workflow
-
-Jira Docs: https://docs.atlassian.com/software/jira/docs/api/REST/6.4.13/#d2e3530
+# [Project Workflow](https://docs.atlassian.com/software/jira/docs/api/REST/6.4.13/#d2e3530)
 
 HTTP Method | URL
 ------------ | -------------
