@@ -24,6 +24,8 @@ HTTP Method | URL
 
 # [Project Workflow](https://docs.atlassian.com/software/jira/docs/api/REST/6.4.13/#d2e3530)
 
-HTTP Method | URL
+Following API can be used to fetch workflow details of a Jira project.
+
+HTTP Method | URL | Auth
 ------------ | -------------
-**GET** | `https://[jira-url]/api/2/project/{projectIdOrKey}/statuses`
+**GET** | `https://[jira-url]/api/2/project/{projectIdOrKey}/statuses` | Not required
