@@ -11,13 +11,21 @@ We need to create a http-header named `Authorization` of following form
 
 # Calling JIRA RESTful API and returning JIRA Project Workflow
 
-
 [Jira 6.4 REST API Docs](https://docs.atlassian.com/software/jira/docs/api/REST/6.4/)
 
 Following are examples of some APIs which work without Authentication
 
 HTTP Method | URL
 ------------ | -------------
-**GET** | `https://jira.local/rest/api/2/dashboard`
-**GET** | `https://jira.local/rest/api/latest/issue/Jira-1234?expand=names,renderedFields`
-**GET** | `https://jira.local/rest/menu/latest/appswitcher`
+**GET** | `https://[jira-url]/rest/api/2/dashboard`
+**GET** | `https://[jira-url]/rest/api/latest/issue/Jira-1234?expand=names,renderedFields`
+**GET** | `https://[jira-url]/rest/menu/latest/appswitcher`
+
+
+# Project Workflow
+
+Jira Docs: https://docs.atlassian.com/software/jira/docs/api/REST/6.4.13/#d2e3530
+
+HTTP Method | URL
+------------ | -------------
+**GET** | `https://[jira-url]/api/2/project/{projectIdOrKey}/statuses`
