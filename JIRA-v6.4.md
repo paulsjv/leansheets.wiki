@@ -28,4 +28,4 @@ Following API can be used to fetch workflow details of a Jira project.
 
 HTTP Method | URL | Auth
 ------------ | ------------- | -------------
-**GET** | `https://[jira-url]/api/2/project/{projectIdOrKey}/statuses` | Not required
+**GET** | `https://[jira-url]/api/2/project/{projectIdOrKey}/statuses` | Is required
