@@ -8,6 +8,14 @@ We need to create a http-header named `Authorization` of following form
 
 `"Authorzation: Basic [(BASE 64 encoded value of)username:password]"`
 
+**base64 encode:**
+
+`echo -n 'username:password' | base64`
+
+**base64 decode:**
+
+`echo 'c3VwZXJtYW46c3VwZXJwb3dlcg==' | base64 -D`
+
 
 # Calling JIRA RESTful API and returning JIRA Project Workflow
 
